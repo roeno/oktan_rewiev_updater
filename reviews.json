@@ -3,18 +3,6 @@
   "user_ratings_total": 100,
   "reviews": [
     {
-      "author_name": "György Glonda",
-      "author_url": "https://www.google.com/maps/contrib/101828590236114431553/reviews",
-      "language": "en-US",
-      "original_language": "hu",
-      "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjUMEne2KZFpBrnOKcQ6BvXvFcXseFoqQF5GOK-5pg3LEVsmczfk=s128-c0x00000000-cc-rp-mo-ba2",
-      "rating": 5,
-      "relative_time_description": "3 months ago",
-      "text": "Professional preparation and attitude towards people are outstanding! For many years, only with them! I recommend them to everyone!",
-      "time": 1790078089,
-      "translated": true
-    },
-    {
       "author_name": "Sándor Pintye",
       "author_url": "https://www.google.com/maps/contrib/112434430679499036188/reviews",
       "language": "en-US",
@@ -33,9 +21,21 @@
       "original_language": "hu",
       "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjVh9NEk1bggo8Ay7b49Sx1kzbG9M8vh6djWze-BpvMA6xyVuyJu=s128-c0x00000000-cc-rp-mo-ba3",
       "rating": 5,
-      "relative_time_description": "a week ago",
+      "relative_time_description": "2 weeks ago",
       "text": "Very nice service! Fast and fair price.",
       "time": 1797265744,
+      "translated": true
+    },
+    {
+      "author_name": "György Glonda",
+      "author_url": "https://www.google.com/maps/contrib/101828590236114431553/reviews",
+      "language": "en-US",
+      "original_language": "hu",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjUMEne2KZFpBrnOKcQ6BvXvFcXseFoqQF5GOK-5pg3LEVsmczfk=s128-c0x00000000-cc-rp-mo-ba2",
+      "rating": 5,
+      "relative_time_description": "3 months ago",
+      "text": "Professional preparation and attitude towards people are outstanding! For many years, only with them! I recommend them to everyone!",
+      "time": 1790078089,
       "translated": true
     },
     {
