@@ -15,18 +15,6 @@
       "translated": true
     },
     {
-      "author_name": "László Kozma",
-      "author_url": "https://www.google.com/maps/contrib/103403186192714414629/reviews",
-      "language": "en-US",
-      "original_language": "hu",
-      "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjVh9NEk1bggo8Ay7b49Sx1kzbG9M8vh6djWze-BpvMA6xyVuyJu=s128-c0x00000000-cc-rp-mo-ba3",
-      "rating": 5,
-      "relative_time_description": "2 weeks ago",
-      "text": "Very nice service! Fast and fair price.",
-      "time": 1797265744,
-      "translated": true
-    },
-    {
       "author_name": "György Glonda",
       "author_url": "https://www.google.com/maps/contrib/101828590236114431553/reviews",
       "language": "en-US",
@@ -60,6 +48,18 @@
       "relative_time_description": "3 months ago",
       "text": "If you are looking for a professional training organization, I highly recommend them!",
       "time": 1788949919,
+      "translated": true
+    },
+    {
+      "author_name": "Zoltán Ajtai",
+      "author_url": "https://www.google.com/maps/contrib/108939203270526547924/reviews",
+      "language": "en-US",
+      "original_language": "hu",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjWuszI-GEbCWhAHoY3lyGr9EatbZxn7qo6UccPVEYnrSMB6ng=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "relative_time_description": "6 months ago",
+      "text": "Correct, well-trained professionals work here. I highly recommend them to everyone. :)",
+      "time": 1781258126,
       "translated": true
     }
   ]
